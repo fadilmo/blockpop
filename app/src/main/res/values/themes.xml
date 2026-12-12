@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.BlockPop" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#2E7CF6</item>
+        <item name="android:navigationBarColor">#1B3FA0</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#2E7CF6</item>
+    </style>
+</resources>

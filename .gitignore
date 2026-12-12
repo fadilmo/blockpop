@@ -1,0 +1,19 @@
+# Build outputs
+build/
+dist/
+.gradle/
+out/
+
+# Packages (publish via GitHub Releases instead)
+*.apk
+*.aab
+
+# Signing keys — NEVER commit (keep a private backup!)
+*.keystore
+*.jks
+
+# Local / IDE
+local.properties
+*.iml
+.idea/
+.vscode/
